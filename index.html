@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Affirmations — 21-Day Mindset Journeys</title>
+  <meta name="description" content="Repeat daily affirmations, complete 21-day journeys, and share your progress as images. Available on iOS and Android." />
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Your Affirmations — 21-Day Mindset Journeys" />
+  <meta property="og:description" content="Build a positive mindset with daily affirmations. Journeys, reminders, haptics, and share-as-image." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daniel-arturo-mendoza.github.io/your-affirmations/" />
+  <!-- Replace with your hosted preview image later -->
+  <meta property="og:image" content="https://daniel-arturo-mendoza.github.io/your-affirmations/og-image.jpg" />
+
+  <style>
+    :root { --bg:#ffffff; --text:#111827; --muted:#6b7280; --accent:#0ea5e9; --card:#f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; color:var(--text); background:var(--bg); }
+    .container { max-width: 960px; margin: 0 auto; padding: 24px; }
+    header { padding: 48px 0 24px; text-align: center; }
+    h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 12px; }
+    p.lead { font-size: clamp(16px, 2.4vw, 20px); color: var(--muted); margin: 0 auto 20px; max-width: 720px; }
+    .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center;
+      padding: 12px 18px; border-radius: 12px; text-decoration:none; font-weight:600;
+      background: var(--text); color: white;
+    }
+    .btn.secondary { background: var(--accent); color: #003244; }
+    .section { background: var(--card); border-radius: 16px; padding: 24px; margin: 24px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .feature { background: white; border-radius: 14px; padding: 16px; border: 1px solid #e5e7eb; }
+    .feature h3 { margin: 0 0 8px; font-size: 18px; }
+    .gallery img { width: 100%; border-radius: 12px; border: 1px solid #e5e7eb; }
+    footer { text-align:center; color: var(--muted); padding: 32px 0 56px; }
+    .logo { font-weight: 800; letter-spacing: .2px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">YOUR AFFIRMATIONS</div>
+      <h1>Build a Positive Mindset in 21 Days</h1>
+      <p class="lead">Repeat daily affirmations, complete guided Journeys, set gentle reminders with haptic feedback, and share your progress as images.</p>
+      <div class="cta">
+        <!-- Replace with your real store links -->
+        <a class="btn" href="https://apps.apple.com/" target="_blank" rel="noopener">Download on the App Store</a>
+        <a class="btn secondary" href="https://play.google.com/store" target="_blank" rel="noopener">Get it on Google Play</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="grid">
+        <div class="feature">
+          <h3>✨ 21-Day Journeys</h3>
+          <p>Stay consistent with structured daily repetition. Your streak builds momentum.</p>
+        </div>
+        <div class="feature">
+          <h3>🧘‍♀️ Gentle Reminders & Haptics</h3>
+          <p>Timely nudges and tactile feedback to keep you engaged without stress.</p>
+        </div>
+        <div class="feature">
+          <h3>🖼️ Share as Image</h3>
+          <p>Create beautiful, branded affirmation images to share with friends and socials.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 style="margin-top:0">Sample Affirmations</h2>
+      <p class="lead" style="margin-bottom:16px">A few examples of what you can generate and share from the app.</p>
+      <div class="grid gallery">
+        <!-- Replace with your real exported images stored in this repo -->
+        <img src="sample-1.jpg" alt="Affirmation sample 1" />
+        <img src="sample-2.jpg" alt="Affirmation sample 2" />
+        <img src="sample-3.jpg" alt="Affirmation sample 3" />
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Your Affirmations — DMZ Studio</div>
+      <div><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a> · <a href="mailto:contact@dmzstudio.app">Email</a></div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
